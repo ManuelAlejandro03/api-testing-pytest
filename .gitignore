@@ -1,0 +1,16 @@
+# Entornos virtuales
+venv/
+.venv/
+
+# Caché de Python
+__pycache__/
+*.py[cod]
+
+# Caché de Pytest
+.pytest_cache/
+
+# Variables de entorno
+.env
+
+# Configuración local de VS Code
+.vscode/
